@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phonebook</title>
+    <!-- Connect the external CSS file -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📒 Phonebook</h1>
+
+        <!-- Form to add / update a contact -->
+        <div class="form-box">
+            <input type="text" id="nameInput" placeholder="Name">
+            <input type="text" id="phoneInput" placeholder="Phone number">
+            <button id="addBtn">Add Contact</button>
+        </div>
+
+        <!-- Search box -->
+        <input type="text" id="searchInput" placeholder="Search by name or phone...">
+
+        <!-- Message area for errors / status -->
+        <p id="message"></p>
+
+        <!-- Contacts will be shown here -->
+        <ul id="contactList"></ul>
+    </div>
+
+    <!-- Connect the external JS file -->
+    <script src="js/script.js"></script>
+</body>
+</html>
